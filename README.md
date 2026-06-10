@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Hovhannes — Full-Stack Engineer
 
-🚀 **Full-Stack JavaScript Engineer** who ships production systems end-to-end — from database schema and REST APIs to UI and deployment pipelines.  
-I co-built **EgoWidgets**, a production SaaS platform for FACEIT and CS2 streamers, owning full-stack engineering across auth, payments, admin systems, infrastructure, and AI integrations.  
+🚀 **Full-Stack Software Engineer with 3+ years of experience** who ships production systems end-to-end — from database schema and REST APIs to UI and deployment pipelines.  
+I co-built **EgoWidgets**, a production SaaS platform for FACEIT and CS2 streamers, owning full-stack engineering across auth, payments, admin systems, infrastructure. 
 I don't just write code — I build reliable products, take ownership of the full lifecycle, and treat every project as if it were my own.
 
 ---
@@ -9,7 +9,7 @@ I don't just write code — I build reliable products, take ownership of the ful
 ## 🧩 Tech Stack
 
 **Frontend**
-- ⚛️ React, Next.js
+- ⚛️ React, Next.js, Vue.js
 - ⚡ Vite
 - 🟦 TypeScript, JavaScript (ES2023+)
 - 🎨 TailwindCSS, HTML5, CSS3
@@ -17,20 +17,20 @@ I don't just write code — I build reliable products, take ownership of the ful
 **Backend**
 - 🟩 Node.js, Express.js
 - 🐘 PHP, Laravel
-- 🔌 REST APIs, WebSockets
-- 🔐 Auth systems (JWT, OAuth 2.0, RBAC), subscription & billing flows
+- 🔌 REST APIs, OAuth 2.0
+- 🔐 JWT Auth, RBAC, subscription & billing flows
 
 **Databases & Infrastructure**
-- 🗄️ PostgreSQL, Supabase, MySQL, MongoDB
-- ☁️ VPS management, Vercel, Cloudflare
+- 🗄️ PostgreSQL, Supabase, MongoDB, Redis
+- ☁️ VPS & Server Administration, Vercel, Cloudflare
 - 🐳 Docker
-- 🔄 CI/CD pipelines, production deployments & monitoring
+- 🔄 CI/CD & Deployments, production monitoring
 
 **Languages**
 - 📌 JavaScript, TypeScript, PHP, Python, SQL, HTML5, CSS3, Bash, 1C:Enterprise
 
 **Tools**
-- ⚡ Git, GitHub, VS Code, Cursor AI, Postman, Linux, SSH, NPM
+- ⚡ Git, GitHub, GitLab, VS Code, Cursor AI, Postman, Linux, SSH, NPM
 
 **AI-Augmented Development**
 - 🤖 Cursor AI, Claude Code
@@ -39,31 +39,25 @@ I don't just write code — I build reliable products, take ownership of the ful
 
 ---
 
-## 🏗️ Featured Project
+## 🏗️ What I've Shipped
 
-### [EgoWidgets](https://egowidgets.com) — Production SaaS for FACEIT & CS2 Streamers
-Co-built the entire product from scratch alongside [@AramDanielyan](https://github.com/AmenadieIl):
-- React + Vite + TypeScript frontend with real-time FACEIT API integration
-- Node.js + Express.js backend with JWT auth, RBAC, and subscription logic
-- NOWPayments integration for crypto payment processing (webhooks, billing flows)
-- Admin panel for user management, billing oversight, and platform operations
-- PostgreSQL + Supabase data layer — schema design, migrations, query optimization
-- Frontend deployed on Vercel, backend on self-managed VPS infrastructure
-- AI-powered feature integrations shipped end-to-end
+- Architected and launched a **production SaaS platform** from scratch — auth, payments, admin panel, database, deployment, all owned end-to-end
+- Integrated a **crypto payment gateway** (NOWPayments) with webhooks, billing logic, and edge case handling on a live platform
+- Built **secure REST APIs** with JWT authentication, refresh token rotation, and role-based access control
+- Designed **full database architecture** on PostgreSQL + Supabase — schema, migrations, query optimization
+- Contributed to SaaS products serving **2,000+ users** and generating up to **$20K/month**
+- Delivered **10+ client projects** — dashboards, internal tools, third-party integrations across React, Vue, Node, PHP, Laravel
+- Deployed and maintained **VPS infrastructure** with CI/CD pipelines — zero-downtime releases, production incident handling
+- Shipped **AI-powered features** end-to-end, from API integration to frontend rendering
 
 ---
 
-## 📋 About My Work Style
+## 🏆 Background
 
-I treat every client's project as if it were my own business. My goal isn't just to complete tasks — it's to help build reliable software, catch problems early, and contribute ideas that improve both the product and the business.
-
-I keep communication transparent throughout the entire process. You'll always know what's being built, what challenges exist, and what opportunities are ahead.
-
-Whether it's building new features, fixing critical bugs, optimizing performance, or improving architecture — I focus on long-term value, not quick fixes.
-
-**🧑‍💻 3+ Years of Production Experience**  
-**💎 100% Long-Term Contracts**  
-**👨‍🎓 Certified in Quality Assurance & Full-Stack Development**
+- 🎓 BSc in Information Technology — National University of Architecture and Construction of Armenia
+- 👨‍🎓 Certified in Full-Stack Development — Armenian Code Academy
+- ⚙️ Built for industries: **SaaS, e-commerce, business automation, streaming**
+- 🧑‍💻 3+ years of production experience across agencies, startups, and enterprise systems
 
 ---
 
@@ -71,12 +65,12 @@ Whether it's building new features, fixing critical bugs, optimizing performance
 
 🇦🇲 Armenian — Native  
 🇷🇺 Russian — Fluent  
-🇬🇧 English — Professional
+🇬🇧 English — Professional Working Proficiency
 
 ---
 
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hovhannes-gharibjanyan)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hovhannes@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hovhannesgharibjanyan)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gharibjanyanhovhannes610@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hovo-gharibjanyan)
